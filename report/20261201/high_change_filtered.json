@@ -1,0 +1,110 @@
+[
+    {
+        "symbol": "1802.TW",
+        "name": "台玻",
+        "price": "68.2",
+        "change": "6.2",
+        "changePercent": "+10%",
+        "volume_k": 302409,
+        "dayHigh": "68.2",
+        "dayLow": "62.9",
+        "isLimitUp": true,
+        "rank": "2"
+    },
+    {
+        "symbol": "2355.TW",
+        "name": "敬鵬",
+        "price": "71.6",
+        "change": "6.5",
+        "changePercent": "+9.98%",
+        "volume_k": 56705,
+        "dayHigh": "71.6",
+        "dayLow": "66.8",
+        "isLimitUp": true,
+        "rank": "17"
+    },
+    {
+        "symbol": "2313.TW",
+        "name": "華通",
+        "price": "222.5",
+        "change": "20.0",
+        "changePercent": "+9.88%",
+        "volume_k": 36520,
+        "dayHigh": "222.5",
+        "dayLow": "210.0",
+        "isLimitUp": true,
+        "rank": "83"
+    },
+    {
+        "symbol": "3105.TWO",
+        "name": "穩懋",
+        "price": "537",
+        "change": "48",
+        "changePercent": "+9.93%",
+        "volume_k": 26715,
+        "dayHigh": "537",
+        "dayLow": "508",
+        "isLimitUp": true,
+        "rank": "52"
+    },
+    {
+        "symbol": "3037.TW",
+        "name": "欣興",
+        "price": "781",
+        "change": "71",
+        "changePercent": "+10%",
+        "volume_k": 21671,
+        "dayHigh": "781",
+        "dayLow": "743",
+        "isLimitUp": true,
+        "rank": "4"
+    },
+    {
+        "symbol": "2367.TW",
+        "name": "燿華",
+        "price": "41.25",
+        "change": "3.75",
+        "changePercent": "+10%",
+        "volume_k": 18673,
+        "dayHigh": "41.25",
+        "dayLow": "38.40",
+        "isLimitUp": true,
+        "rank": "3"
+    },
+    {
+        "symbol": "3026.TW",
+        "name": "禾伸堂",
+        "price": "426.5",
+        "change": "38.5",
+        "changePercent": "+9.92%",
+        "volume_k": 13015,
+        "dayHigh": "426.5",
+        "dayLow": "393.0",
+        "isLimitUp": true,
+        "rank": "59"
+    },
+    {
+        "symbol": "2471.TW",
+        "name": "資通",
+        "price": "72.4",
+        "change": "6.5",
+        "changePercent": "+9.86%",
+        "volume_k": 12781,
+        "dayHigh": "72.4",
+        "dayLow": "66.8",
+        "isLimitUp": true,
+        "rank": "92"
+    },
+    {
+        "symbol": "2455.TW",
+        "name": "全新",
+        "price": "347.0",
+        "change": "31.5",
+        "changePercent": "+9.98%",
+        "volume_k": 11141,
+        "dayHigh": "347.0",
+        "dayLow": "321.5",
+        "isLimitUp": true,
+        "rank": "18"
+    }
+]
