@@ -1,0 +1,122 @@
+[
+    {
+        "symbol": "2312.TW",
+        "name": "金寶",
+        "price": "28.50",
+        "change": "2.55",
+        "changePercent": "+9.83%",
+        "volume_k": 36472,
+        "dayHigh": "28.50",
+        "dayLow": "28.50",
+        "isLimitUp": true,
+        "rank": "34"
+    },
+    {
+        "symbol": "2471.TW",
+        "name": "資通",
+        "price": "87.5",
+        "change": "5.3",
+        "changePercent": "+6.45%",
+        "volume_k": 26270,
+        "dayHigh": "90.4",
+        "dayLow": "84.0",
+        "isLimitUp": false,
+        "rank": "68"
+    },
+    {
+        "symbol": "3704.TW",
+        "name": "合勤控",
+        "price": "39.00",
+        "change": "2.00",
+        "changePercent": "+5.41%",
+        "volume_k": 21633,
+        "dayHigh": "40.45",
+        "dayLow": "38.10",
+        "isLimitUp": false,
+        "rank": "79"
+    },
+    {
+        "symbol": "1416.TW",
+        "name": "廣豐",
+        "price": "17.75",
+        "change": "1.60",
+        "changePercent": "+9.91%",
+        "volume_k": 19771,
+        "dayHigh": "17.75",
+        "dayLow": "16.30",
+        "isLimitUp": true,
+        "rank": "20"
+    },
+    {
+        "symbol": "6163.TWO",
+        "name": "華電網",
+        "price": "41.60",
+        "change": "2.90",
+        "changePercent": "+7.49%",
+        "volume_k": 16397,
+        "dayHigh": "42.55",
+        "dayLow": "40.80",
+        "isLimitUp": false,
+        "rank": "58"
+    },
+    {
+        "symbol": "6112.TW",
+        "name": "邁達特",
+        "price": "55.3",
+        "change": "3.6",
+        "changePercent": "+6.96%",
+        "volume_k": 15340,
+        "dayHigh": "56.8",
+        "dayLow": "53.8",
+        "isLimitUp": false,
+        "rank": "63"
+    },
+    {
+        "symbol": "3029.TW",
+        "name": "零壹",
+        "price": "151.5",
+        "change": "13.5",
+        "changePercent": "+9.78%",
+        "volume_k": 14931,
+        "dayHigh": "151.5",
+        "dayLow": "146.0",
+        "isLimitUp": true,
+        "rank": "35"
+    },
+    {
+        "symbol": "4919.TW",
+        "name": "新唐",
+        "price": "107.5",
+        "change": "7.0",
+        "changePercent": "+6.97%",
+        "volume_k": 13797,
+        "dayHigh": "110.5",
+        "dayLow": "99.6",
+        "isLimitUp": false,
+        "rank": "62"
+    },
+    {
+        "symbol": "6919.TW",
+        "name": "康霈*",
+        "price": "75.9",
+        "change": "6.9",
+        "changePercent": "+10%",
+        "volume_k": 11393,
+        "dayHigh": "75.9",
+        "dayLow": "68.2",
+        "isLimitUp": true,
+        "rank": "3"
+    },
+    {
+        "symbol": "5490.TWO",
+        "name": "同亨",
+        "price": "32.55",
+        "change": "2.95",
+        "changePercent": "+9.97%",
+        "volume_k": 11047,
+        "dayHigh": "32.55",
+        "dayLow": "29.90",
+        "isLimitUp": true,
+        "rank": "10"
+    }
+]
