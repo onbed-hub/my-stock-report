@@ -1,0 +1,26 @@
+[
+    {
+        "symbol": "5490.TWO",
+        "name": "同亨",
+        "price": "35.10",
+        "change": "2.55",
+        "changePercent": "+7.83%",
+        "volume_k": 23439,
+        "dayHigh": "35.25",
+        "dayLow": "32.00",
+        "isLimitUp": false,
+        "rank": "18"
+    },
+    {
+        "symbol": "6245.TWO",
+        "name": "立端",
+        "price": "107.0",
+        "change": "9.6",
+        "changePercent": "+9.86%",
+        "volume_k": 19129,
+        "dayHigh": "107.0",
+        "dayLow": "99.9",
+        "isLimitUp": true,
+        "rank": "12"
+    }
+]
