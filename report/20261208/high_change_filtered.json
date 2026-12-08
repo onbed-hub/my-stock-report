@@ -1,0 +1,74 @@
+[
+    {
+        "symbol": "3105.TWO",
+        "name": "穩懋",
+        "price": "578",
+        "change": "52",
+        "changePercent": "+9.89%",
+        "volume_k": 32862,
+        "dayHigh": "578",
+        "dayLow": "526",
+        "isLimitUp": true,
+        "rank": "25"
+    },
+    {
+        "symbol": "6140.TWO",
+        "name": "訊達",
+        "price": "41.50",
+        "change": "3.75",
+        "changePercent": "+9.93%",
+        "volume_k": 18476,
+        "dayHigh": "41.50",
+        "dayLow": "38.30",
+        "isLimitUp": true,
+        "rank": "18"
+    },
+    {
+        "symbol": "3051.TW",
+        "name": "力特",
+        "price": "22.40",
+        "change": "2.00",
+        "changePercent": "+9.8%",
+        "volume_k": 13926,
+        "dayHigh": "22.40",
+        "dayLow": "20.10",
+        "isLimitUp": true,
+        "rank": "39"
+    },
+    {
+        "symbol": "3701.TW",
+        "name": "大眾控",
+        "price": "64.1",
+        "change": "5.8",
+        "changePercent": "+9.95%",
+        "volume_k": 13558,
+        "dayHigh": "64.1",
+        "dayLow": "57.0",
+        "isLimitUp": true,
+        "rank": "15"
+    },
+    {
+        "symbol": "6919.TW",
+        "name": "康霈*",
+        "price": "75.9",
+        "change": "6.9",
+        "changePercent": "+10%",
+        "volume_k": 11505,
+        "dayHigh": "75.9",
+        "dayLow": "67.1",
+        "isLimitUp": true,
+        "rank": "6"
+    },
+    {
+        "symbol": "8422.TW",
+        "name": "可寧衛*",
+        "price": "23.20",
+        "change": "1.90",
+        "changePercent": "+8.92%",
+        "volume_k": 11035,
+        "dayHigh": "23.40",
+        "dayLow": "22.00",
+        "isLimitUp": false,
+        "rank": "55"
+    }
+]
