@@ -1,0 +1,86 @@
+[
+    {
+        "symbol": "1314.TW",
+        "name": "中石化",
+        "price": "7.26",
+        "change": "0.45",
+        "changePercent": "+6.61%",
+        "volume_k": 36562,
+        "dayHigh": "7.33",
+        "dayLow": "6.90",
+        "isLimitUp": false,
+        "rank": "44"
+    },
+    {
+        "symbol": "5490.TWO",
+        "name": "同亨",
+        "price": "39.30",
+        "change": "2.90",
+        "changePercent": "+7.97%",
+        "volume_k": 33010,
+        "dayHigh": "40.00",
+        "dayLow": "35.70",
+        "isLimitUp": false,
+        "rank": "26"
+    },
+    {
+        "symbol": "6919.TW",
+        "name": "康霈*",
+        "price": "80.1",
+        "change": "4.2",
+        "changePercent": "+5.53%",
+        "volume_k": 18872,
+        "dayHigh": "82.5",
+        "dayLow": "75.9",
+        "isLimitUp": false,
+        "rank": "60"
+    },
+    {
+        "symbol": "4979.TWO",
+        "name": "華星光",
+        "price": "338.5",
+        "change": "23.5",
+        "changePercent": "+7.46%",
+        "volume_k": 17898,
+        "dayHigh": "346.5",
+        "dayLow": "305.0",
+        "isLimitUp": false,
+        "rank": "30"
+    },
+    {
+        "symbol": "3051.TW",
+        "name": "力特",
+        "price": "23.95",
+        "change": "1.55",
+        "changePercent": "+6.92%",
+        "volume_k": 15605,
+        "dayHigh": "24.50",
+        "dayLow": "21.80",
+        "isLimitUp": false,
+        "rank": "38"
+    },
+    {
+        "symbol": "8069.TWO",
+        "name": "元太",
+        "price": "135.0",
+        "change": "8.0",
+        "changePercent": "+6.3%",
+        "volume_k": 13653,
+        "dayHigh": "137.0",
+        "dayLow": "123.5",
+        "isLimitUp": false,
+        "rank": "50"
+    },
+    {
+        "symbol": "2374.TW",
+        "name": "佳能",
+        "price": "51.2",
+        "change": "4.6",
+        "changePercent": "+9.87%",
+        "volume_k": 11284,
+        "dayHigh": "51.2",
+        "dayLow": "48.35",
+        "isLimitUp": true,
+        "rank": "13"
+    }
+]
