@@ -13,7 +13,7 @@ def get_expected_subfolder(stock_id: str) -> str:
     """根據股號開頭的純數字第一碼決定子目錄"""
     pure_id = stock_id.split(".")[0]
     if pure_id.isdigit():
-        return pure_id[0]
+        return pure_id[-1]
     return "other"
 
 
