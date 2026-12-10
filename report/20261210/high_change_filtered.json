@@ -1,0 +1,98 @@
+[
+    {
+        "symbol": "1802.TW",
+        "name": "台玻",
+        "price": "64.6",
+        "change": "5.8",
+        "changePercent": "+9.86%",
+        "volume_k": 241602,
+        "dayHigh": "64.6",
+        "dayLow": "60.4",
+        "isLimitUp": true,
+        "rank": "36"
+    },
+    {
+        "symbol": "2464.TW",
+        "name": "盟立",
+        "price": "184.5",
+        "change": "13.0",
+        "changePercent": "+7.58%",
+        "volume_k": 39663,
+        "dayHigh": "188.5",
+        "dayLow": "175.0",
+        "isLimitUp": false,
+        "rank": "83"
+    },
+    {
+        "symbol": "2374.TW",
+        "name": "佳能",
+        "price": "56.3",
+        "change": "5.1",
+        "changePercent": "+9.96%",
+        "volume_k": 29154,
+        "dayHigh": "56.3",
+        "dayLow": "51.2",
+        "isLimitUp": true,
+        "rank": "10"
+    },
+    {
+        "symbol": "4916.TW",
+        "name": "事欣科",
+        "price": "116.0",
+        "change": "10.5",
+        "changePercent": "+9.95%",
+        "volume_k": 26675,
+        "dayHigh": "116.0",
+        "dayLow": "109.5",
+        "isLimitUp": true,
+        "rank": "14"
+    },
+    {
+        "symbol": "2471.TW",
+        "name": "資通",
+        "price": "80.0",
+        "change": "5.2",
+        "changePercent": "+6.95%",
+        "volume_k": 25059,
+        "dayHigh": "82.2",
+        "dayLow": "74.8",
+        "isLimitUp": false,
+        "rank": "100"
+    },
+    {
+        "symbol": "6147.TWO",
+        "name": "頎邦",
+        "price": "140.0",
+        "change": "12.5",
+        "changePercent": "+9.8%",
+        "volume_k": 14661,
+        "dayHigh": "140.0",
+        "dayLow": "130.0",
+        "isLimitUp": true,
+        "rank": "48"
+    },
+    {
+        "symbol": "7765.TW",
+        "name": "中華資安",
+        "price": "431.5",
+        "change": "39.0",
+        "changePercent": "+9.94%",
+        "volume_k": 13732,
+        "dayHigh": "431.5",
+        "dayLow": "377.0",
+        "isLimitUp": true,
+        "rank": "21"
+    },
+    {
+        "symbol": "1409.TW",
+        "name": "新纖",
+        "price": "22.35",
+        "change": "1.65",
+        "changePercent": "+7.97%",
+        "volume_k": 12152,
+        "dayHigh": "22.60",
+        "dayLow": "21.20",
+        "isLimitUp": false,
+        "rank": "72"
+    }
+]
