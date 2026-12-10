@@ -1,0 +1,6 @@
+🚀 V3 Pro 穩定版 | 模式: HOT | 日期: 20261210
+-----------------------------------------------------------------------------------------------------------------------------
+[1] 正在處理: 00416A.TW (00416A.TW)...Error processing 00416A.TW-stock-indicators.json: '<' not supported between instances of 'NoneType' and 'float'
+[2] 正在處理: 00418A.TW (00418A.TW)...Error processing 00418A.TW-stock-indicators.json: '<' not supported between instances of 'NoneType' and 'float'
+
+✅ 完成！報告位於: report/20261210/hot-trend-backtest-live.html
