@@ -1,0 +1,86 @@
+[
+    {
+        "symbol": "00632R.TW",
+        "name": "元大台灣50反1",
+        "price": "11.99",
+        "change": "0.72",
+        "changePercent": "+6.39%",
+        "volume_k": 316340,
+        "dayHigh": "11.99",
+        "dayLow": "11.70",
+        "isLimitUp": false,
+        "rank": "26"
+    },
+    {
+        "symbol": "00664R.TW",
+        "name": "國泰臺灣加權反1",
+        "price": "1.93",
+        "change": "0.12",
+        "changePercent": "+6.63%",
+        "volume_k": 46478,
+        "dayHigh": "1.93",
+        "dayLow": "1.87",
+        "isLimitUp": false,
+        "rank": "23"
+    },
+    {
+        "symbol": "00686R.TW",
+        "name": "群益臺灣加權反1",
+        "price": "1.18",
+        "change": "0.06",
+        "changePercent": "+5.36%",
+        "volume_k": 20348,
+        "dayHigh": "1.19",
+        "dayLow": "1.16",
+        "isLimitUp": false,
+        "rank": "32"
+    },
+    {
+        "symbol": "5475.TWO",
+        "name": "德宏",
+        "price": "164.5",
+        "change": "12.0",
+        "changePercent": "+7.87%",
+        "volume_k": 18374,
+        "dayHigh": "164.5",
+        "dayLow": "138.0",
+        "isLimitUp": false,
+        "rank": "19"
+    },
+    {
+        "symbol": "00676R.TW",
+        "name": "富邦臺灣加權反1",
+        "price": "6.59",
+        "change": "0.38",
+        "changePercent": "+6.12%",
+        "volume_k": 14871,
+        "dayHigh": "6.59",
+        "dayLow": "6.43",
+        "isLimitUp": false,
+        "rank": "27"
+    },
+    {
+        "symbol": "3564.TWO",
+        "name": "其陽",
+        "price": "60.1",
+        "change": "5.4",
+        "changePercent": "+9.87%",
+        "volume_k": 11745,
+        "dayHigh": "60.1",
+        "dayLow": "54.1",
+        "isLimitUp": true,
+        "rank": "5"
+    },
+    {
+        "symbol": "6221.TWO",
+        "name": "晉泰",
+        "price": "41.45",
+        "change": "3.75",
+        "changePercent": "+9.95%",
+        "volume_k": 10811,
+        "dayHigh": "41.45",
+        "dayLow": "39.45",
+        "isLimitUp": true,
+        "rank": "2"
+    }
+]
