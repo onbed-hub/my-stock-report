@@ -1,0 +1,98 @@
+[
+    {
+        "symbol": "5314.TWO",
+        "name": "世紀*",
+        "price": "21.75",
+        "change": "1.95",
+        "changePercent": "+9.85%",
+        "volume_k": 45899,
+        "dayHigh": "21.75",
+        "dayLow": "20.20",
+        "isLimitUp": true,
+        "rank": "27"
+    },
+    {
+        "symbol": "2471.TW",
+        "name": "資通",
+        "price": "91.9",
+        "change": "8.3",
+        "changePercent": "+9.93%",
+        "volume_k": 27748,
+        "dayHigh": "91.9",
+        "dayLow": "85.2",
+        "isLimitUp": true,
+        "rank": "11"
+    },
+    {
+        "symbol": "6148.TWO",
+        "name": "驊宏資",
+        "price": "48.65",
+        "change": "2.45",
+        "changePercent": "+5.3%",
+        "volume_k": 24360,
+        "dayHigh": "50.8",
+        "dayLow": "46.20",
+        "isLimitUp": false,
+        "rank": "57"
+    },
+    {
+        "symbol": "6614.TW",
+        "name": "資拓宏宇",
+        "price": "67.5",
+        "change": "6.1",
+        "changePercent": "+9.93%",
+        "volume_k": 17471,
+        "dayHigh": "67.5",
+        "dayLow": "62.3",
+        "isLimitUp": true,
+        "rank": "12"
+    },
+    {
+        "symbol": "2374.TW",
+        "name": "佳能",
+        "price": "54.7",
+        "change": "4.9",
+        "changePercent": "+9.95%",
+        "volume_k": 17059,
+        "dayHigh": "54.7",
+        "dayLow": "49.50",
+        "isLimitUp": true,
+        "rank": "6"
+    },
+    {
+        "symbol": "6416.TW",
+        "name": "瑞祺電通",
+        "price": "146.0",
+        "change": "13.0",
+        "changePercent": "+9.77%",
+        "volume_k": 15147,
+        "dayHigh": "146.0",
+        "dayLow": "128.0",
+        "isLimitUp": true,
+        "rank": "32"
+    },
+    {
+        "symbol": "3149.TW",
+        "name": "正達",
+        "price": "64.6",
+        "change": "5.8",
+        "changePercent": "+9.86%",
+        "volume_k": 13836,
+        "dayHigh": "64.6",
+        "dayLow": "59.3",
+        "isLimitUp": true,
+        "rank": "26"
+    },
+    {
+        "symbol": "6697.TWO",
+        "name": "東捷資訊",
+        "price": "63.9",
+        "change": "5.8",
+        "changePercent": "+9.98%",
+        "volume_k": 12744,
+        "dayHigh": "63.9",
+        "dayLow": "57.7",
+        "isLimitUp": true,
+        "rank": "4"
+    }
+]
