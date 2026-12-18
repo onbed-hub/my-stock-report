@@ -1,0 +1,98 @@
+[
+    {
+        "symbol": "2464.TW",
+        "name": "盟立",
+        "price": "198.5",
+        "change": "18.0",
+        "changePercent": "+9.97%",
+        "volume_k": 42662,
+        "dayHigh": "198.5",
+        "dayLow": "186.0",
+        "isLimitUp": true,
+        "rank": "15"
+    },
+    {
+        "symbol": "2049.TW",
+        "name": "上銀",
+        "price": "348.0",
+        "change": "27.5",
+        "changePercent": "+8.58%",
+        "volume_k": 20970,
+        "dayHigh": "352.5",
+        "dayLow": "333.0",
+        "isLimitUp": false,
+        "rank": "68"
+    },
+    {
+        "symbol": "2359.TW",
+        "name": "所羅門",
+        "price": "116.0",
+        "change": "10.5",
+        "changePercent": "+9.95%",
+        "volume_k": 15690,
+        "dayHigh": "116.0",
+        "dayLow": "106.0",
+        "isLimitUp": true,
+        "rank": "21"
+    },
+    {
+        "symbol": "8050.TWO",
+        "name": "廣積",
+        "price": "64.9",
+        "change": "5.8",
+        "changePercent": "+9.81%",
+        "volume_k": 14921,
+        "dayHigh": "65.0",
+        "dayLow": "59.4",
+        "isLimitUp": false,
+        "rank": "48"
+    },
+    {
+        "symbol": "2465.TW",
+        "name": "麗臺",
+        "price": "112.5",
+        "change": "10.0",
+        "changePercent": "+9.76%",
+        "volume_k": 14689,
+        "dayHigh": "112.5",
+        "dayLow": "105.0",
+        "isLimitUp": true,
+        "rank": "50"
+    },
+    {
+        "symbol": "4533.TWO",
+        "name": "協易機",
+        "price": "34.00",
+        "change": "2.05",
+        "changePercent": "+6.42%",
+        "volume_k": 14579,
+        "dayHigh": "34.90",
+        "dayLow": "32.40",
+        "isLimitUp": false,
+        "rank": "93"
+    },
+    {
+        "symbol": "4540.TW",
+        "name": "全球傳動",
+        "price": "63.1",
+        "change": "5.7",
+        "changePercent": "+9.93%",
+        "volume_k": 11416,
+        "dayHigh": "63.1",
+        "dayLow": "61.0",
+        "isLimitUp": true,
+        "rank": "25"
+    },
+    {
+        "symbol": "5392.TWO",
+        "name": "能率",
+        "price": "36.75",
+        "change": "3.25",
+        "changePercent": "+9.7%",
+        "volume_k": 10283,
+        "dayHigh": "36.85",
+        "dayLow": "33.45",
+        "isLimitUp": false,
+        "rank": "51"
+    }
+]
