@@ -1,0 +1,122 @@
+[
+    {
+        "symbol": "00685L.TW",
+        "name": "群益臺灣加權正2",
+        "price": "8.22",
+        "change": "0.56",
+        "changePercent": "+7.31%",
+        "volume_k": 461064,
+        "dayHigh": "8.24",
+        "dayLow": "7.87",
+        "isLimitUp": false,
+        "rank": "100"
+    },
+    {
+        "symbol": "6285.TW",
+        "name": "啟碁",
+        "price": "277.0",
+        "change": "25.0",
+        "changePercent": "+9.92%",
+        "volume_k": 47762,
+        "dayHigh": "277.0",
+        "dayLow": "266.5",
+        "isLimitUp": true,
+        "rank": "37"
+    },
+    {
+        "symbol": "2049.TW",
+        "name": "上銀",
+        "price": "382.5",
+        "change": "34.5",
+        "changePercent": "+9.91%",
+        "volume_k": 24363,
+        "dayHigh": "382.5",
+        "dayLow": "350.0",
+        "isLimitUp": true,
+        "rank": "38"
+    },
+    {
+        "symbol": "3704.TW",
+        "name": "合勤控",
+        "price": "50.8",
+        "change": "4.5",
+        "changePercent": "+9.84%",
+        "volume_k": 20678,
+        "dayHigh": "50.8",
+        "dayLow": "48.05",
+        "isLimitUp": true,
+        "rank": "52"
+    },
+    {
+        "symbol": "4576.TW",
+        "name": "大銀微系統",
+        "price": "311.0",
+        "change": "23.0",
+        "changePercent": "+7.99%",
+        "volume_k": 17184,
+        "dayHigh": "316.5",
+        "dayLow": "296.0",
+        "isLimitUp": false,
+        "rank": "85"
+    },
+    {
+        "symbol": "6166.TW",
+        "name": "凌華",
+        "price": "139.5",
+        "change": "12.5",
+        "changePercent": "+9.84%",
+        "volume_k": 14051,
+        "dayHigh": "139.5",
+        "dayLow": "127.5",
+        "isLimitUp": true,
+        "rank": "54"
+    },
+    {
+        "symbol": "2451.TW",
+        "name": "創見",
+        "price": "280.5",
+        "change": "20.0",
+        "changePercent": "+7.68%",
+        "volume_k": 13711,
+        "dayHigh": "286.0",
+        "dayLow": "258.5",
+        "isLimitUp": false,
+        "rank": "90"
+    },
+    {
+        "symbol": "6163.TWO",
+        "name": "華電網",
+        "price": "44.30",
+        "change": "3.60",
+        "changePercent": "+8.85%",
+        "volume_k": 11896,
+        "dayHigh": "44.70",
+        "dayLow": "40.60",
+        "isLimitUp": false,
+        "rank": "72"
+    },
+    {
+        "symbol": "2395.TW",
+        "name": "研華",
+        "price": "853",
+        "change": "77",
+        "changePercent": "+9.92%",
+        "volume_k": 10540,
+        "dayHigh": "853",
+        "dayLow": "813",
+        "isLimitUp": true,
+        "rank": "35"
+    },
+    {
+        "symbol": "5388.TW",
+        "name": "中磊",
+        "price": "84.8",
+        "change": "7.7",
+        "changePercent": "+9.99%",
+        "volume_k": 10396,
+        "dayHigh": "84.8",
+        "dayLow": "82.3",
+        "isLimitUp": true,
+        "rank": "15"
+    }
+]
