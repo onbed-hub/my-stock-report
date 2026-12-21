@@ -94,13 +94,7 @@ do
     done
 
     # 2. ✨ 同步對應日期的 summary_combined_*.png 圖片
-    if [ "$i" -eq 0 ]; then
-        IMG_NAME="summary_combined_$CURR_D.png"
-    else
-        DAYS_AGO=$((i + 1))
-        PREV_D=$(date -d "$DAYS_AGO days ago" +%Y%m%d)
-        IMG_NAME="summary_combined_${PREV_D}.png"
-    fi
+    IMG_NAME="summary_combined_${CURR_D}.png"
     SRC_IMG_PATH="$IMG_BASE_SRC/$IMG_NAME"
 
     if [ -f "$SRC_IMG_PATH" ]; then
