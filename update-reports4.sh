@@ -29,7 +29,8 @@ STATIC_DIVIDEND_DIR="./basic_data/dividend"
 echo "📅 準備更新報告與同步基礎資料..."
 
 export PATH=/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin
-JQ_CMD="/usr/local/bin/jq"
+#JQ_CMD="/usr/local/bin/jq"
+JQ_CMD=$(which jq)
 
 # --- A. 同步基礎資料到「本地根目錄」(僅限 TXT) ---
 if [ -d "$STATIC_BASE_SRC" ]; then
