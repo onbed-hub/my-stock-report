@@ -1,0 +1,110 @@
+[
+    {
+        "symbol": "5388.TW",
+        "name": "中磊",
+        "price": "102.0",
+        "change": "8.8",
+        "changePercent": "+9.44%",
+        "volume_k": 100474,
+        "dayHigh": "102.5",
+        "dayLow": "92.9",
+        "isLimitUp": false,
+        "rank": "39"
+    },
+    {
+        "symbol": "2323.TW",
+        "name": "中環",
+        "price": "11.30",
+        "change": "0.95",
+        "changePercent": "+9.18%",
+        "volume_k": 31183,
+        "dayHigh": "11.35",
+        "dayLow": "10.25",
+        "isLimitUp": false,
+        "rank": "41"
+    },
+    {
+        "symbol": "3596.TW",
+        "name": "智易",
+        "price": "208.0",
+        "change": "18.5",
+        "changePercent": "+9.76%",
+        "volume_k": 24910,
+        "dayHigh": "208.0",
+        "dayLow": "190.0",
+        "isLimitUp": true,
+        "rank": "34"
+    },
+    {
+        "symbol": "6148.TWO",
+        "name": "驊宏資",
+        "price": "46.80",
+        "change": "3.80",
+        "changePercent": "+8.84%",
+        "volume_k": 18960,
+        "dayHigh": "47.30",
+        "dayLow": "42.30",
+        "isLimitUp": false,
+        "rank": "44"
+    },
+    {
+        "symbol": "7765.TW",
+        "name": "中華資安",
+        "price": "675",
+        "change": "61",
+        "changePercent": "+9.93%",
+        "volume_k": 15200,
+        "dayHigh": "675",
+        "dayLow": "628",
+        "isLimitUp": true,
+        "rank": "14"
+    },
+    {
+        "symbol": "6690.TWO",
+        "name": "安碁資訊",
+        "price": "396.0",
+        "change": "21.0",
+        "changePercent": "+5.6%",
+        "volume_k": 12264,
+        "dayHigh": "407.5",
+        "dayLow": "361.0",
+        "isLimitUp": false,
+        "rank": "64"
+    },
+    {
+        "symbol": "7767.TWO",
+        "name": "仁大資訊",
+        "price": "96.0",
+        "change": "4.7",
+        "changePercent": "+5.15%",
+        "volume_k": 10666,
+        "dayHigh": "100.0",
+        "dayLow": "90.3",
+        "isLimitUp": false,
+        "rank": "68"
+    },
+    {
+        "symbol": "6446.TW",
+        "name": "藥華藥",
+        "price": "1445",
+        "change": "120",
+        "changePercent": "+9.06%",
+        "volume_k": 10640,
+        "dayHigh": "1455",
+        "dayLow": "1345",
+        "isLimitUp": false,
+        "rank": "42"
+    },
+    {
+        "symbol": "6263.TWO",
+        "name": "普萊德",
+        "price": "231.5",
+        "change": "13.5",
+        "changePercent": "+6.19%",
+        "volume_k": 10544,
+        "dayHigh": "234.5",
+        "dayLow": "208.5",
+        "isLimitUp": false,
+        "rank": "58"
+    }
+]
