@@ -1,0 +1,122 @@
+[
+    {
+        "symbol": "5388.TW",
+        "name": "中磊",
+        "price": "109.5",
+        "change": "7.5",
+        "changePercent": "+7.35%",
+        "volume_k": 77177,
+        "dayHigh": "109.5",
+        "dayLow": "99.2",
+        "isLimitUp": false,
+        "rank": "62"
+    },
+    {
+        "symbol": "2105.TW",
+        "name": "正新",
+        "price": "29.95",
+        "change": "2.25",
+        "changePercent": "+8.12%",
+        "volume_k": 49536,
+        "dayHigh": "29.95",
+        "dayLow": "27.90",
+        "isLimitUp": false,
+        "rank": "59"
+    },
+    {
+        "symbol": "3702.TW",
+        "name": "大聯大",
+        "price": "94.7",
+        "change": "7.2",
+        "changePercent": "+8.23%",
+        "volume_k": 44480,
+        "dayHigh": "96.2",
+        "dayLow": "88.3",
+        "isLimitUp": false,
+        "rank": "57"
+    },
+    {
+        "symbol": "2464.TW",
+        "name": "盟立",
+        "price": "188.5",
+        "change": "12.5",
+        "changePercent": "+7.1%",
+        "volume_k": 42792,
+        "dayHigh": "191.0",
+        "dayLow": "171.5",
+        "isLimitUp": false,
+        "rank": "63"
+    },
+    {
+        "symbol": "3715.TW",
+        "name": "定穎投控",
+        "price": "159.5",
+        "change": "8.0",
+        "changePercent": "+5.28%",
+        "volume_k": 31387,
+        "dayHigh": "160.5",
+        "dayLow": "148.0",
+        "isLimitUp": false,
+        "rank": "98"
+    },
+    {
+        "symbol": "3037.TW",
+        "name": "欣興",
+        "price": "561",
+        "change": "29",
+        "changePercent": "+5.45%",
+        "volume_k": 31257,
+        "dayHigh": "571",
+        "dayLow": "531",
+        "isLimitUp": false,
+        "rank": "93"
+    },
+    {
+        "symbol": "3036.TW",
+        "name": "文曄",
+        "price": "214.5",
+        "change": "16.5",
+        "changePercent": "+8.33%",
+        "volume_k": 20732,
+        "dayHigh": "214.5",
+        "dayLow": "196.0",
+        "isLimitUp": false,
+        "rank": "54"
+    },
+    {
+        "symbol": "2301.TW",
+        "name": "光寶科",
+        "price": "215.0",
+        "change": "14.0",
+        "changePercent": "+6.97%",
+        "volume_k": 17760,
+        "dayHigh": "216.5",
+        "dayLow": "206.5",
+        "isLimitUp": false,
+        "rank": "65"
+    },
+    {
+        "symbol": "2359.TW",
+        "name": "所羅門",
+        "price": "122.0",
+        "change": "11.0",
+        "changePercent": "+9.91%",
+        "volume_k": 16265,
+        "dayHigh": "122.0",
+        "dayLow": "109.5",
+        "isLimitUp": true,
+        "rank": "27"
+    },
+    {
+        "symbol": "6588.TWO",
+        "name": "東典光電",
+        "price": "99.4",
+        "change": "9.0",
+        "changePercent": "+9.96%",
+        "volume_k": 10589,
+        "dayHigh": "99.4",
+        "dayLow": "90.4",
+        "isLimitUp": true,
+        "rank": "13"
+    }
+]
