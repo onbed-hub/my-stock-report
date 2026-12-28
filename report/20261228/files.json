@@ -1,4 +1,6 @@
 [
+  "macro_risk_radar.txt",
+  "all-eps-report.html",
   "all-trend-backtest-report.txt",
   "all-trend-backtest-report.html",
   "qiskit-summary.txt",
@@ -1280,6 +1282,7 @@
   "qiskit/9/2369.TW-report.txt",
   "qiskit/9/9919.TW-report.txt",
   "qiskit/9/1909.TW-report.txt",
+  "foreign-acceleration-report.html",
   "stock-analysis/6/2496.TW-stock-analysis.html",
   "stock-analysis/6/8426.TWO-stock-analysis.html",
   "stock-analysis/6/7956.TWO-stock-analysis.html",
@@ -12016,5 +12019,6 @@
   "hmm/9/4549.TWO-hmm.txt",
   "hmm/9/3489.TWO-hmm.html",
   "hmm/9/8299.TWO-hmm.html",
-  "hmm/9/9919.TW-hmm.txt"
+  "hmm/9/9919.TW-hmm.txt",
+  "consolidation-report.html"
 ]
