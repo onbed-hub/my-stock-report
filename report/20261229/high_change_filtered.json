@@ -1,0 +1,86 @@
+[
+    {
+        "symbol": "4540.TW",
+        "name": "全球傳動",
+        "price": "71.9",
+        "change": "3.8",
+        "changePercent": "+5.58%",
+        "volume_k": 41474,
+        "dayHigh": "74.9",
+        "dayLow": "67.6",
+        "isLimitUp": false,
+        "rank": "65"
+    },
+    {
+        "symbol": "2374.TW",
+        "name": "佳能",
+        "price": "63.8",
+        "change": "4.1",
+        "changePercent": "+6.87%",
+        "volume_k": 36406,
+        "dayHigh": "65.0",
+        "dayLow": "59.5",
+        "isLimitUp": false,
+        "rank": "50"
+    },
+    {
+        "symbol": "6245.TWO",
+        "name": "立端",
+        "price": "159.0",
+        "change": "10.0",
+        "changePercent": "+6.71%",
+        "volume_k": 22438,
+        "dayHigh": "162.0",
+        "dayLow": "142.0",
+        "isLimitUp": false,
+        "rank": "51"
+    },
+    {
+        "symbol": "8050.TWO",
+        "name": "廣積",
+        "price": "73.3",
+        "change": "4.3",
+        "changePercent": "+6.23%",
+        "volume_k": 18827,
+        "dayHigh": "74.4",
+        "dayLow": "69.0",
+        "isLimitUp": false,
+        "rank": "59"
+    },
+    {
+        "symbol": "6416.TW",
+        "name": "瑞祺電通",
+        "price": "194.5",
+        "change": "17.5",
+        "changePercent": "+9.89%",
+        "volume_k": 18808,
+        "dayHigh": "194.5",
+        "dayLow": "172.0",
+        "isLimitUp": true,
+        "rank": "21"
+    },
+    {
+        "symbol": "4938.TW",
+        "name": "和碩",
+        "price": "89.2",
+        "change": "5.4",
+        "changePercent": "+6.44%",
+        "volume_k": 13824,
+        "dayHigh": "91.5",
+        "dayLow": "84.5",
+        "isLimitUp": false,
+        "rank": "54"
+    },
+    {
+        "symbol": "2379.TW",
+        "name": "瑞昱",
+        "price": "890",
+        "change": "60",
+        "changePercent": "+7.23%",
+        "volume_k": 11729,
+        "dayHigh": "908",
+        "dayLow": "817",
+        "isLimitUp": false,
+        "rank": "47"
+    }
+]
