@@ -1,0 +1,122 @@
+[
+    {
+        "symbol": "5490.TWO",
+        "name": "同亨",
+        "price": "57.0",
+        "change": "5.1",
+        "changePercent": "+9.83%",
+        "volume_k": 35680,
+        "dayHigh": "57.0",
+        "dayLow": "52.4",
+        "isLimitUp": true,
+        "rank": "43"
+    },
+    {
+        "symbol": "3029.TW",
+        "name": "零壹",
+        "price": "184.5",
+        "change": "14.0",
+        "changePercent": "+8.21%",
+        "volume_k": 28030,
+        "dayHigh": "187.5",
+        "dayLow": "173.0",
+        "isLimitUp": false,
+        "rank": "62"
+    },
+    {
+        "symbol": "2468.TW",
+        "name": "華經",
+        "price": "65.0",
+        "change": "3.7",
+        "changePercent": "+6.04%",
+        "volume_k": 26302,
+        "dayHigh": "67.1",
+        "dayLow": "63.0",
+        "isLimitUp": false,
+        "rank": "90"
+    },
+    {
+        "symbol": "6416.TW",
+        "name": "瑞祺電通",
+        "price": "220.5",
+        "change": "12.0",
+        "changePercent": "+5.76%",
+        "volume_k": 24543,
+        "dayHigh": "229.0",
+        "dayLow": "214.5",
+        "isLimitUp": false,
+        "rank": "96"
+    },
+    {
+        "symbol": "4979.TWO",
+        "name": "華星光",
+        "price": "315.0",
+        "change": "20.5",
+        "changePercent": "+6.96%",
+        "volume_k": 20919,
+        "dayHigh": "323.0",
+        "dayLow": "300.0",
+        "isLimitUp": false,
+        "rank": "76"
+    },
+    {
+        "symbol": "2471.TW",
+        "name": "資通",
+        "price": "100.5",
+        "change": "8.7",
+        "changePercent": "+9.48%",
+        "volume_k": 20750,
+        "dayHigh": "100.5",
+        "dayLow": "94.4",
+        "isLimitUp": true,
+        "rank": "53"
+    },
+    {
+        "symbol": "6148.TWO",
+        "name": "驊宏資",
+        "price": "43.00",
+        "change": "2.50",
+        "changePercent": "+6.17%",
+        "volume_k": 12881,
+        "dayHigh": "43.60",
+        "dayLow": "41.25",
+        "isLimitUp": false,
+        "rank": "89"
+    },
+    {
+        "symbol": "5353.TWO",
+        "name": "台林",
+        "price": "40.70",
+        "change": "3.70",
+        "changePercent": "+10%",
+        "volume_k": 12777,
+        "dayHigh": "40.70",
+        "dayLow": "36.25",
+        "isLimitUp": true,
+        "rank": "5"
+    },
+    {
+        "symbol": "6140.TWO",
+        "name": "訊達",
+        "price": "34.80",
+        "change": "2.60",
+        "changePercent": "+8.07%",
+        "volume_k": 12681,
+        "dayHigh": "35.40",
+        "dayLow": "33.00",
+        "isLimitUp": false,
+        "rank": "64"
+    },
+    {
+        "symbol": "8099.TWO",
+        "name": "大世科",
+        "price": "211.0",
+        "change": "15.5",
+        "changePercent": "+7.93%",
+        "volume_k": 10402,
+        "dayHigh": "215.0",
+        "dayLow": "197.5",
+        "isLimitUp": false,
+        "rank": "66"
+    }
+]
